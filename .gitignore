@@ -1,0 +1,6 @@
+renders/
+review/
+audio/
+node_modules/
+*.mp4
+*.wav
